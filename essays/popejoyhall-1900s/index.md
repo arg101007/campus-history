@@ -15,7 +15,6 @@ layout: essay
 Popejoy Hall at the University of New Mexico in the 1970s
 Popejoy Hall, located on the University of New Mexico (UNM) campus in Albuquerque, became an important center for performing arts in New Mexico during the 1970s. The decade marked a significant period in the development of the university’s cultural life, as Popejoy helped connect students and local residents with professional theater, music, dance, and other live performances. To understand its history, it is helpful to look at the hall’s origins, its role during the 1970s, and its growing importance to Albuquerque’s arts community.
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
 ## Background of Popejoy Hall
 
@@ -32,13 +31,11 @@ Popejoy Hall is known today as the largest performing arts venue in New Mexico. 
   caption= Beginning of Popejoy Hall from Archetects Northwest drawing. 	
 Center for Southwest Research, University Libraries, University of New Mexico http://elibrary.unm.edu/cswr/ 
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
-## What Changed
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+## Key Moments 
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+Popejoy hall has gone through many major events throughout its years. Being on main campus it is seen in the background of many pivotal moments that were photographed. One example of this is the photograph taken when the National Guard was sent to UNM due to an anti war riot that became destructive. Seeing the building in the background of this photograph gives the building its own sense of history and realness. It has been a recognizable and primary building that most New Mexicans will notice once seeing an image. Not only was it there for many historical events but it also was primarily a part of such events. It hosted broadway shows that had never been seen anywhere else in Albuquerque, and gave first time performances for many! Having such a historical building on campus can remind those who are current students that there was a time before they arrived. It can give them more of an understanding of their campus and the buildings they pass by each day. 
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
@@ -58,7 +55,7 @@ Replace with a short slide title" | split: ','
 %}
 
 {% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
+1970 UNM campus picutured with National Guard, Popejoy Hall can be seen in the background of the emotional image. 
 Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
 Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
 %}
