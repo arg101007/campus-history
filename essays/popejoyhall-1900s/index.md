@@ -30,7 +30,7 @@ Popejoy Hall is known today as the largest performing arts venue in New Mexico. 
   width="100%"
   caption= Beginning of Popejoy Hall from Archetects Northwest drawing. 	
 Center for Southwest Research, University Libraries, University of New Mexico http://elibrary.unm.edu/cswr/ 
-
+image-path=Popejoy(3).jpg
 
 
 ## Key Moments 
