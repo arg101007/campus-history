@@ -58,7 +58,7 @@ image-path=Popejoy(2).JPG
   image-path=Popejoy(1).jpg
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+
 
 ## Why This History Matters
 
