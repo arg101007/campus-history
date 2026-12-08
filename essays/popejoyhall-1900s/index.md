@@ -15,14 +15,12 @@ layout: essay
 Popejoy Hall at the University of New Mexico in the 1970s
 Popejoy Hall, located on the University of New Mexico (UNM) campus in Albuquerque, became an important center for performing arts in New Mexico during the 1970s. The decade marked a significant period in the development of the university’s cultural life, as Popejoy helped connect students and local residents with professional theater, music, dance, and other live performances. To understand its history, it is helpful to look at the hall’s origins, its role during the 1970s, and its growing importance to Albuquerque’s arts community.
 
-
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
-## Main Story
+## Background of Popejoy Hall
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
+Popejoy Hall is known today as the largest performing arts venue in New Mexico. It seats about 1,900 people and is located in Albuquerque on UNM main campus. Popejoy was established in 1966, after a few years Popejoy has gone through renovations and seating adjustments. Although some slight changes have been made, its legacy and purpose remains strong in Albuquerque culture. The performing center has brought diverse arts experiences, public speakers, and student led performances to the public which creates a sense of community and gathers diverse people from different backgrounds. For example there is evidence found of a speaker named Klaus Keil spoke at Popejoy Hall just five months after the first NASA landing on the moon. He spoke about the work that was being done with findings on the moon, he spoke to legislatures, news reporters, and others. This is just one example of the many diverse groups and speakers that have taken advantage of Popejoy Hall and the impact it has on the community. 
 
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
