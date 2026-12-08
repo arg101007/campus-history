@@ -37,36 +37,13 @@ image-path=Popejoy(3).jpg
 
 Popejoy hall has gone through many major events throughout its years. Being on main campus it is seen in the background of many pivotal moments that were photographed. One example of this is the photograph taken when the National Guard was sent to UNM due to an anti war riot that became destructive. Seeing the building in the background of this photograph gives the building its own sense of history and realness. It has been a recognizable and primary building that most New Mexicans will notice once seeing an image. Not only was it there for many historical events but it also was primarily a part of such events. It hosted broadway shows that had never been seen anywhere else in Albuquerque, and gave first time performances for many! Having such a historical building on campus can remind those who are current students that there was a time before they arrived. It can give them more of an understanding of their campus and the buildings they pass by each day. 
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption= Image taken when Nation Guard had to intervene on a riot outside Popjoy Hall which can be seen on right side of image
+Center for Southwest Research, University Libraries, University of New Mexico http://elibrary.unm.edu/cswr/ 
+image-path=Popejoy(2).JPG
 
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
-%}
-
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
-
-{% assign captions =
-1970 UNM campus picutured with National Guard, Popejoy Hall can be seen in the background of the emotional image. 
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
 ## Tom L. Popejoy
 
