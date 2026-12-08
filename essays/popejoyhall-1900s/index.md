@@ -68,10 +68,10 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
 
 Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
-## Evidence
+## Tom L. Popejoy
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
-
+	By 1970 Popejoy was already established, well known, and well running. But prior to this year there were a few pivotal changes. The main change that most know of is the change in name. Tom L. Popejoy was the University of New Mexico president from 1948-1968. After his retirement in 1968 the Hall was named in his honor. President Popejoy was a major figure for the expansion of UNM as a whole. He was an advocate for defending academic freedom and he was a major influence on the establishment of the school of medicine. Finally, he was a major advocate for the first performing arts center. He dedicated time and energy into raising the funds needed to open the center. His change and influence on the performing arts center is what gave him the honor of it being named after him. This is something that students and visitors should be reminded of as they pass by or attend a performance. It allows us to understand the work it took to build something so influential to the state of New Mexico.
+  
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
      Keep it centered, not floated. -->
