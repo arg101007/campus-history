@@ -14,7 +14,7 @@ start:                                   # the year your story begins, shown on 
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+Popejoy Hall at the University of New Mexico in the 1970s Popejoy Hall, located on the University of New Mexico (UNM) campus in Albuquerque, became an important center for performing arts in New Mexico during the 1970s. The decade marked a significant period in the development of the university’s cultural life, as Popejoy helped connect students and local residents with professional theater, music, dance, and other live performances. To understand its history, it is helpful to look at the hall’s origins, its role during the 1970s, and its growing importance to Albuquerque’s arts community.
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
